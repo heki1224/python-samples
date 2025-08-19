@@ -1,0 +1,11 @@
+# === Web API Client ===
+requests      # HTTP通信を簡単に行うためのライブラリ
+pandas         # データ分析や操作を行うためのライブラリ
+
+# === Web Application Framework ===
+fastapi      # 高速なWebフレームワーク
+uvicorn[standard] # FastAPIを動作させるためのASGIサーバー
+pydantic       # FastAPIで使われるデータバリデーションライブラリ
+
+# === Testing ===
+pytest         # テストを記述・実行するためのフレームワーク
